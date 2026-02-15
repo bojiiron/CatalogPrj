@@ -1,0 +1,533 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Zhelqazkova\\Shared\\Catalog\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|e:\\zhelqazkova\\shared\\catalog\\nunitcatalog\\loginviewmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|solutionrelative:nunitcatalog\\loginviewmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|e:\\zhelqazkova\\shared\\catalog\\catalog\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|solutionrelative:catalog\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|e:\\zhelqazkova\\shared\\catalog\\nunitcatalog\\registerviewmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|solutionrelative:nunitcatalog\\registerviewmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|e:\\zhelqazkova\\shared\\catalog\\catalog\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|solutionrelative:catalog\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|e:\\zhelqazkova\\shared\\catalog\\catalog\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|solutionrelative:catalog\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|e:\\zhelqazkova\\shared\\catalog\\nunitcatalog\\genreindexmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|solutionrelative:nunitcatalog\\genreindexmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|e:\\zhelqazkova\\shared\\catalog\\catalog\\pages\\genre\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|solutionrelative:catalog\\pages\\genre\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|e:\\zhelqazkova\\shared\\catalog\\nunitcatalog\\genreeditmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|solutionrelative:nunitcatalog\\genreeditmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|e:\\zhelqazkova\\shared\\catalog\\nunitcatalog\\genredetailsmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|solutionrelative:nunitcatalog\\genredetailsmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|e:\\zhelqazkova\\shared\\catalog\\catalog\\pages\\genre\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|solutionrelative:catalog\\pages\\genre\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|e:\\zhelqazkova\\shared\\catalog\\nunitcatalog\\genredeletemodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|solutionrelative:nunitcatalog\\genredeletemodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|e:\\zhelqazkova\\shared\\catalog\\catalog\\pages\\genre\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|solutionrelative:catalog\\pages\\genre\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|e:\\zhelqazkova\\shared\\catalog\\nunitcatalog\\genrecreatemodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|solutionrelative:nunitcatalog\\genrecreatemodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|e:\\zhelqazkova\\shared\\catalog\\catalog\\pages\\genre\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|solutionrelative:catalog\\pages\\genre\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|e:\\zhelqazkova\\shared\\catalog\\nunitcatalog\\filmindexmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|solutionrelative:nunitcatalog\\filmindexmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|e:\\zhelqazkova\\shared\\catalog\\catalog\\pages\\films\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|solutionrelative:catalog\\pages\\films\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|e:\\zhelqazkova\\shared\\catalog\\nunitcatalog\\filmeditmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|solutionrelative:nunitcatalog\\filmeditmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|e:\\zhelqazkova\\shared\\catalog\\catalog\\pages\\films\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|solutionrelative:catalog\\pages\\films\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|e:\\zhelqazkova\\shared\\catalog\\nunitcatalog\\filmdetailsmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|solutionrelative:nunitcatalog\\filmdetailsmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|e:\\zhelqazkova\\shared\\catalog\\catalog\\pages\\films\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|solutionrelative:catalog\\pages\\films\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|e:\\zhelqazkova\\shared\\catalog\\nunitcatalog\\filmdeletemodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|solutionrelative:nunitcatalog\\filmdeletemodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|e:\\zhelqazkova\\shared\\catalog\\catalog\\pages\\films\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|solutionrelative:catalog\\pages\\films\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|e:\\zhelqazkova\\shared\\catalog\\nunitcatalog\\filmcreatemodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|solutionrelative:nunitcatalog\\filmcreatemodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|e:\\zhelqazkova\\shared\\catalog\\catalog\\pages\\films\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|solutionrelative:catalog\\pages\\films\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|e:\\zhelqazkova\\shared\\catalog\\nunitcatalog\\actorindexmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|solutionrelative:nunitcatalog\\actorindexmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|e:\\zhelqazkova\\shared\\catalog\\catalog\\pages\\actor\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|solutionrelative:catalog\\pages\\actor\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|e:\\zhelqazkova\\shared\\catalog\\nunitcatalog\\actoreditmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|solutionrelative:nunitcatalog\\actoreditmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|e:\\zhelqazkova\\shared\\catalog\\catalog\\pages\\actor\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|solutionrelative:catalog\\pages\\actor\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|e:\\zhelqazkova\\shared\\catalog\\nunitcatalog\\actordetailsmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|solutionrelative:nunitcatalog\\actordetailsmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|e:\\zhelqazkova\\shared\\catalog\\catalog\\pages\\actor\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D64A5804-2AB7-435E-B617-1658F528003F}|Catalog\\Catalog.csproj|solutionrelative:catalog\\pages\\actor\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|e:\\zhelqazkova\\shared\\catalog\\nunitcatalog\\actordeletemodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|solutionrelative:nunitcatalog\\actordeletemodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|e:\\zhelqazkova\\shared\\catalog\\nunitcatalog\\catalogcontexttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44DC258-E241-428B-A6E7-76D79CF18A3D}|NUnitCatalog\\NUnitCatalog.csproj|solutionrelative:nunitcatalog\\catalogcontexttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginViewModelTests.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\LoginViewModelTests.cs",
+              "RelativeDocumentMoniker": "NUnitCatalog\\LoginViewModelTests.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\LoginViewModelTests.cs",
+              "RelativeToolTip": "NUnitCatalog\\LoginViewModelTests.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAAwGcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:54:09.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegisterViewModelTests.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\RegisterViewModelTests.cs",
+              "RelativeDocumentMoniker": "NUnitCatalog\\RegisterViewModelTests.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\RegisterViewModelTests.cs",
+              "RelativeToolTip": "NUnitCatalog\\RegisterViewModelTests.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAwwN0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:53:28.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "Catalog\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "Catalog\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:53:03.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Catalog\\Pages\\Index.cshtml.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Catalog\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:52:51.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Catalog\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "Catalog\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:52:41.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GenreIndexModelTests.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\GenreIndexModelTests.cs",
+              "RelativeDocumentMoniker": "NUnitCatalog\\GenreIndexModelTests.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\GenreIndexModelTests.cs",
+              "RelativeToolTip": "NUnitCatalog\\GenreIndexModelTests.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAwwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:52:06.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Genre\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Catalog\\Pages\\Genre\\Index.cshtml.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Genre\\Index.cshtml.cs",
+              "RelativeToolTip": "Catalog\\Pages\\Genre\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:51:50.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GenreEditModelTests.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\GenreEditModelTests.cs",
+              "RelativeDocumentMoniker": "NUnitCatalog\\GenreEditModelTests.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\GenreEditModelTests.cs",
+              "RelativeToolTip": "NUnitCatalog\\GenreEditModelTests.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAmwD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:51:33.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GenreDetailsModelTests.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\GenreDetailsModelTests.cs",
+              "RelativeDocumentMoniker": "NUnitCatalog\\GenreDetailsModelTests.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\GenreDetailsModelTests.cs",
+              "RelativeToolTip": "NUnitCatalog\\GenreDetailsModelTests.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA4wDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:51:05.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Genre\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "Catalog\\Pages\\Genre\\Details.cshtml.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Genre\\Details.cshtml.cs",
+              "RelativeToolTip": "Catalog\\Pages\\Genre\\Details.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:50:48.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GenreDeleteModelTests.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\GenreDeleteModelTests.cs",
+              "RelativeDocumentMoniker": "NUnitCatalog\\GenreDeleteModelTests.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\GenreDeleteModelTests.cs",
+              "RelativeToolTip": "NUnitCatalog\\GenreDeleteModelTests.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAmwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:50:32.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Genre\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "Catalog\\Pages\\Genre\\Delete.cshtml.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Genre\\Delete.cshtml.cs",
+              "RelativeToolTip": "Catalog\\Pages\\Genre\\Delete.cshtml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAcwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:50:14.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GenreCreateModelTests.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\GenreCreateModelTests.cs",
+              "RelativeDocumentMoniker": "NUnitCatalog\\GenreCreateModelTests.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\GenreCreateModelTests.cs",
+              "RelativeToolTip": "NUnitCatalog\\GenreCreateModelTests.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAmwD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:50:00.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Genre\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Catalog\\Pages\\Genre\\Create.cshtml.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Genre\\Create.cshtml.cs",
+              "RelativeToolTip": "Catalog\\Pages\\Genre\\Create.cshtml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wBoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:49:31.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FilmIndexModelTests.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\FilmIndexModelTests.cs",
+              "RelativeDocumentMoniker": "NUnitCatalog\\FilmIndexModelTests.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\FilmIndexModelTests.cs",
+              "RelativeToolTip": "NUnitCatalog\\FilmIndexModelTests.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAkwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:49:15.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Films\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Catalog\\Pages\\Films\\Index.cshtml.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Films\\Index.cshtml.cs",
+              "RelativeToolTip": "Catalog\\Pages\\Films\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:48:56.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FilmEditModelTests.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\FilmEditModelTests.cs",
+              "RelativeDocumentMoniker": "NUnitCatalog\\FilmEditModelTests.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\FilmEditModelTests.cs",
+              "RelativeToolTip": "NUnitCatalog\\FilmEditModelTests.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAqwD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:48:37.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Films\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "Catalog\\Pages\\Films\\Edit.cshtml.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Films\\Edit.cshtml.cs",
+              "RelativeToolTip": "Catalog\\Pages\\Films\\Edit.cshtml.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAuwD4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:48:16.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FilmDetailsModelTests.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\FilmDetailsModelTests.cs",
+              "RelativeDocumentMoniker": "NUnitCatalog\\FilmDetailsModelTests.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\FilmDetailsModelTests.cs",
+              "RelativeToolTip": "NUnitCatalog\\FilmDetailsModelTests.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:47:53.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Films\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "Catalog\\Pages\\Films\\Details.cshtml.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Films\\Details.cshtml.cs",
+              "RelativeToolTip": "Catalog\\Pages\\Films\\Details.cshtml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAcwBsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:47:35.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FilmDeleteModelTests.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\FilmDeleteModelTests.cs",
+              "RelativeDocumentMoniker": "NUnitCatalog\\FilmDeleteModelTests.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\FilmDeleteModelTests.cs",
+              "RelativeToolTip": "NUnitCatalog\\FilmDeleteModelTests.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAYwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:47:20.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Films\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "Catalog\\Pages\\Films\\Delete.cshtml.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Films\\Delete.cshtml.cs",
+              "RelativeToolTip": "Catalog\\Pages\\Films\\Delete.cshtml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAwDEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:47:04.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FilmCreateModelTests.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\FilmCreateModelTests.cs",
+              "RelativeDocumentMoniker": "NUnitCatalog\\FilmCreateModelTests.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\FilmCreateModelTests.cs",
+              "RelativeToolTip": "NUnitCatalog\\FilmCreateModelTests.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:46:44.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Films\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Catalog\\Pages\\Films\\Create.cshtml.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Films\\Create.cshtml.cs",
+              "RelativeToolTip": "Catalog\\Pages\\Films\\Create.cshtml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:46:22.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ActorIndexModelTests.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\ActorIndexModelTests.cs",
+              "RelativeDocumentMoniker": "NUnitCatalog\\ActorIndexModelTests.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\ActorIndexModelTests.cs",
+              "RelativeToolTip": "NUnitCatalog\\ActorIndexModelTests.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:45:23.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Actor\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Catalog\\Pages\\Actor\\Index.cshtml.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Actor\\Index.cshtml.cs",
+              "RelativeToolTip": "Catalog\\Pages\\Actor\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:45:05.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ActorEditModelTests.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\ActorEditModelTests.cs",
+              "RelativeDocumentMoniker": "NUnitCatalog\\ActorEditModelTests.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\ActorEditModelTests.cs",
+              "RelativeToolTip": "NUnitCatalog\\ActorEditModelTests.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAADwvzEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:44:45.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Actor\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "Catalog\\Pages\\Actor\\Edit.cshtml.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Actor\\Edit.cshtml.cs",
+              "RelativeToolTip": "Catalog\\Pages\\Actor\\Edit.cshtml.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAkwDwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:44:23.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ActorDetailsModelTests.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\ActorDetailsModelTests.cs",
+              "RelativeDocumentMoniker": "NUnitCatalog\\ActorDetailsModelTests.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\ActorDetailsModelTests.cs",
+              "RelativeToolTip": "NUnitCatalog\\ActorDetailsModelTests.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADwvzIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:44:11.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Actor\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "Catalog\\Pages\\Actor\\Details.cshtml.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\Catalog\\Pages\\Actor\\Details.cshtml.cs",
+              "RelativeToolTip": "Catalog\\Pages\\Actor\\Details.cshtml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:43:49.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ActorDeleteModelTests.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\ActorDeleteModelTests.cs",
+              "RelativeDocumentMoniker": "NUnitCatalog\\ActorDeleteModelTests.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\ActorDeleteModelTests.cs",
+              "RelativeToolTip": "NUnitCatalog\\ActorDeleteModelTests.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:43:30.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CatalogContextTests.cs",
+              "DocumentMoniker": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\CatalogContextTests.cs",
+              "RelativeDocumentMoniker": "NUnitCatalog\\CatalogContextTests.cs",
+              "ToolTip": "E:\\Zhelqazkova\\Shared\\Catalog\\NUnitCatalog\\CatalogContextTests.cs",
+              "RelativeToolTip": "NUnitCatalog\\CatalogContextTests.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAswEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T09:38:31.414Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

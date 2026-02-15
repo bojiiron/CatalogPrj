@@ -1,0 +1,37 @@
+### YamlMime:ManagedReference
+items:
+- uid: Catalog.Pages.Account
+  commentId: N:Catalog.Pages.Account
+  id: Catalog.Pages.Account
+  children:
+  - Catalog.Pages.Account.LoginModel
+  - Catalog.Pages.Account.LogoutModel
+  - Catalog.Pages.Account.RegisterModel
+  langs:
+  - csharp
+  - vb
+  name: Catalog.Pages.Account
+  nameWithType: Catalog.Pages.Account
+  fullName: Catalog.Pages.Account
+  type: Namespace
+  assemblies:
+  - Catalog
+references:
+- uid: Catalog.Pages.Account.LoginModel
+  commentId: T:Catalog.Pages.Account.LoginModel
+  href: Catalog.Pages.Account.LoginModel.html
+  name: LoginModel
+  nameWithType: LoginModel
+  fullName: Catalog.Pages.Account.LoginModel
+- uid: Catalog.Pages.Account.LogoutModel
+  commentId: T:Catalog.Pages.Account.LogoutModel
+  href: Catalog.Pages.Account.LogoutModel.html
+  name: LogoutModel
+  nameWithType: LogoutModel
+  fullName: Catalog.Pages.Account.LogoutModel
+- uid: Catalog.Pages.Account.RegisterModel
+  commentId: T:Catalog.Pages.Account.RegisterModel
+  href: Catalog.Pages.Account.RegisterModel.html
+  name: RegisterModel
+  nameWithType: RegisterModel
+  fullName: Catalog.Pages.Account.RegisterModel

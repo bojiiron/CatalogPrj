@@ -1,0 +1,99 @@
+### YamlMime:ManagedReference
+items:
+- uid: Catalog.Data.Models
+  commentId: N:Catalog.Data.Models
+  id: Catalog.Data.Models
+  children:
+  - Catalog.Data.Models.Actor
+  - Catalog.Data.Models.CatalogContext
+  - Catalog.Data.Models.Film
+  - Catalog.Data.Models.FilmActor
+  - Catalog.Data.Models.FilmGenre
+  - Catalog.Data.Models.Genre
+  - Catalog.Data.Models.Userr
+  langs:
+  - csharp
+  - vb
+  name: Catalog.Data.Models
+  nameWithType: Catalog.Data.Models
+  fullName: Catalog.Data.Models
+  type: Namespace
+  assemblies:
+  - Catalog
+references:
+- uid: Catalog.Data.Models.Actor
+  commentId: T:Catalog.Data.Models.Actor
+  parent: Catalog.Data.Models
+  href: Catalog.Data.Models.Actor.html
+  name: Actor
+  nameWithType: Actor
+  fullName: Catalog.Data.Models.Actor
+- uid: Catalog.Data.Models.CatalogContext
+  commentId: T:Catalog.Data.Models.CatalogContext
+  parent: Catalog.Data.Models
+  href: Catalog.Data.Models.CatalogContext.html
+  name: CatalogContext
+  nameWithType: CatalogContext
+  fullName: Catalog.Data.Models.CatalogContext
+- uid: Catalog.Data.Models.Film
+  commentId: T:Catalog.Data.Models.Film
+  parent: Catalog.Data.Models
+  href: Catalog.Data.Models.Film.html
+  name: Film
+  nameWithType: Film
+  fullName: Catalog.Data.Models.Film
+- uid: Catalog.Data.Models.FilmActor
+  commentId: T:Catalog.Data.Models.FilmActor
+  href: Catalog.Data.Models.FilmActor.html
+  name: FilmActor
+  nameWithType: FilmActor
+  fullName: Catalog.Data.Models.FilmActor
+- uid: Catalog.Data.Models.FilmGenre
+  commentId: T:Catalog.Data.Models.FilmGenre
+  href: Catalog.Data.Models.FilmGenre.html
+  name: FilmGenre
+  nameWithType: FilmGenre
+  fullName: Catalog.Data.Models.FilmGenre
+- uid: Catalog.Data.Models.Genre
+  commentId: T:Catalog.Data.Models.Genre
+  parent: Catalog.Data.Models
+  href: Catalog.Data.Models.Genre.html
+  name: Genre
+  nameWithType: Genre
+  fullName: Catalog.Data.Models.Genre
+- uid: Catalog.Data.Models.Userr
+  commentId: T:Catalog.Data.Models.Userr
+  href: Catalog.Data.Models.Userr.html
+  name: Userr
+  nameWithType: Userr
+  fullName: Catalog.Data.Models.Userr
+- uid: Catalog.Data.Models
+  commentId: N:Catalog.Data.Models
+  href: Catalog.html
+  name: Catalog.Data.Models
+  nameWithType: Catalog.Data.Models
+  fullName: Catalog.Data.Models
+  spec.csharp:
+  - uid: Catalog
+    name: Catalog
+    href: Catalog.html
+  - name: .
+  - uid: Catalog.Data
+    name: Data
+    href: Catalog.Data.html
+  - name: .
+  - uid: Catalog.Data.Models
+    name: Models
+    href: Catalog.Data.Models.html
+  spec.vb:
+  - uid: Catalog
+    name: Catalog
+    href: Catalog.html
+  - name: .
+  - uid: Catalog.Data
+    name: Data
+    href: Catalog.Data.html
+  - name: .
+  - uid: Catalog.Data.Models
+    name: Models
+    href: Catalog.Data.Models.html

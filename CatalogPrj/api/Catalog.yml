@@ -1,0 +1,23 @@
+### YamlMime:ManagedReference
+items:
+- uid: Catalog
+  commentId: N:Catalog
+  id: Catalog
+  children:
+  - Catalog.Program
+  langs:
+  - csharp
+  - vb
+  name: Catalog
+  nameWithType: Catalog
+  fullName: Catalog
+  type: Namespace
+  assemblies:
+  - Catalog
+references:
+- uid: Catalog.Program
+  commentId: T:Catalog.Program
+  href: Catalog.Program.html
+  name: Program
+  nameWithType: Program
+  fullName: Catalog.Program

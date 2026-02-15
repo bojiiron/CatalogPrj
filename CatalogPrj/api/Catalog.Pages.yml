@@ -1,0 +1,37 @@
+### YamlMime:ManagedReference
+items:
+- uid: Catalog.Pages
+  commentId: N:Catalog.Pages
+  id: Catalog.Pages
+  children:
+  - Catalog.Pages.ErrorModel
+  - Catalog.Pages.IndexModel
+  - Catalog.Pages.PrivacyModel
+  langs:
+  - csharp
+  - vb
+  name: Catalog.Pages
+  nameWithType: Catalog.Pages
+  fullName: Catalog.Pages
+  type: Namespace
+  assemblies:
+  - Catalog
+references:
+- uid: Catalog.Pages.ErrorModel
+  commentId: T:Catalog.Pages.ErrorModel
+  href: Catalog.Pages.ErrorModel.html
+  name: ErrorModel
+  nameWithType: ErrorModel
+  fullName: Catalog.Pages.ErrorModel
+- uid: Catalog.Pages.IndexModel
+  commentId: T:Catalog.Pages.IndexModel
+  href: Catalog.Pages.IndexModel.html
+  name: IndexModel
+  nameWithType: IndexModel
+  fullName: Catalog.Pages.IndexModel
+- uid: Catalog.Pages.PrivacyModel
+  commentId: T:Catalog.Pages.PrivacyModel
+  href: Catalog.Pages.PrivacyModel.html
+  name: PrivacyModel
+  nameWithType: PrivacyModel
+  fullName: Catalog.Pages.PrivacyModel

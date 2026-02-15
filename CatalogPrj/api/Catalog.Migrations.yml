@@ -1,0 +1,23 @@
+### YamlMime:ManagedReference
+items:
+- uid: Catalog.Migrations
+  commentId: N:Catalog.Migrations
+  id: Catalog.Migrations
+  children:
+  - Catalog.Migrations.AddIdentity
+  langs:
+  - csharp
+  - vb
+  name: Catalog.Migrations
+  nameWithType: Catalog.Migrations
+  fullName: Catalog.Migrations
+  type: Namespace
+  assemblies:
+  - Catalog
+references:
+- uid: Catalog.Migrations.AddIdentity
+  commentId: T:Catalog.Migrations.AddIdentity
+  href: Catalog.Migrations.AddIdentity.html
+  name: AddIdentity
+  nameWithType: AddIdentity
+  fullName: Catalog.Migrations.AddIdentity

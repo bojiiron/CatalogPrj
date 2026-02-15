@@ -1,0 +1,666 @@
+### YamlMime:ManagedReference
+items:
+- uid: Catalog.Data.Models.Actor
+  commentId: T:Catalog.Data.Models.Actor
+  id: Actor
+  parent: Catalog.Data.Models
+  children:
+  - Catalog.Data.Models.Actor.Age
+  - Catalog.Data.Models.Actor.FilmActors
+  - Catalog.Data.Models.Actor.Id
+  - Catalog.Data.Models.Actor.Name
+  - Catalog.Data.Models.Actor.Nationality
+  langs:
+  - csharp
+  - vb
+  name: Actor
+  nameWithType: Actor
+  fullName: Catalog.Data.Models.Actor
+  type: Class
+  source:
+    remote:
+      path: catalog/Data/Models/Actor.cs
+      branch: master
+      repo: https://github.com/Irena187/Catalog.git
+    id: Actor
+    path: Data/Models/Actor.cs
+    startLine: 10
+  assemblies:
+  - Catalog
+  namespace: Catalog.Data.Models
+  summary: >-
+    Represents an actor entity in the catalog system, containing
+
+    basic personal information such as name, age, and nationality,
+
+    as well as a navigation relationship to the films in which
+
+    the actor has participated through the FilmActor entity.
+  example: []
+  syntax:
+    content: public class Actor
+    content.vb: Public Class Actor
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: Catalog.Data.Models.Actor.Id
+  commentId: P:Catalog.Data.Models.Actor.Id
+  id: Id
+  parent: Catalog.Data.Models.Actor
+  langs:
+  - csharp
+  - vb
+  name: Id
+  nameWithType: Actor.Id
+  fullName: Catalog.Data.Models.Actor.Id
+  type: Property
+  source:
+    remote:
+      path: catalog/Data/Models/Actor.cs
+      branch: master
+      repo: https://github.com/Irena187/Catalog.git
+    id: Id
+    path: Data/Models/Actor.cs
+    startLine: 12
+  assemblies:
+  - Catalog
+  namespace: Catalog.Data.Models
+  syntax:
+    content: public int Id { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property Id As Integer
+  overload: Catalog.Data.Models.Actor.Id*
+- uid: Catalog.Data.Models.Actor.Name
+  commentId: P:Catalog.Data.Models.Actor.Name
+  id: Name
+  parent: Catalog.Data.Models.Actor
+  langs:
+  - csharp
+  - vb
+  name: Name
+  nameWithType: Actor.Name
+  fullName: Catalog.Data.Models.Actor.Name
+  type: Property
+  source:
+    remote:
+      path: catalog/Data/Models/Actor.cs
+      branch: master
+      repo: https://github.com/Irena187/Catalog.git
+    id: Name
+    path: Data/Models/Actor.cs
+    startLine: 14
+  assemblies:
+  - Catalog
+  namespace: Catalog.Data.Models
+  syntax:
+    content: public string? Name { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Name As String
+  overload: Catalog.Data.Models.Actor.Name*
+- uid: Catalog.Data.Models.Actor.Age
+  commentId: P:Catalog.Data.Models.Actor.Age
+  id: Age
+  parent: Catalog.Data.Models.Actor
+  langs:
+  - csharp
+  - vb
+  name: Age
+  nameWithType: Actor.Age
+  fullName: Catalog.Data.Models.Actor.Age
+  type: Property
+  source:
+    remote:
+      path: catalog/Data/Models/Actor.cs
+      branch: master
+      repo: https://github.com/Irena187/Catalog.git
+    id: Age
+    path: Data/Models/Actor.cs
+    startLine: 16
+  assemblies:
+  - Catalog
+  namespace: Catalog.Data.Models
+  syntax:
+    content: public int? Age { get; set; }
+    parameters: []
+    return:
+      type: System.Nullable{System.Int32}
+    content.vb: Public Property Age As Integer?
+  overload: Catalog.Data.Models.Actor.Age*
+- uid: Catalog.Data.Models.Actor.Nationality
+  commentId: P:Catalog.Data.Models.Actor.Nationality
+  id: Nationality
+  parent: Catalog.Data.Models.Actor
+  langs:
+  - csharp
+  - vb
+  name: Nationality
+  nameWithType: Actor.Nationality
+  fullName: Catalog.Data.Models.Actor.Nationality
+  type: Property
+  source:
+    remote:
+      path: catalog/Data/Models/Actor.cs
+      branch: master
+      repo: https://github.com/Irena187/Catalog.git
+    id: Nationality
+    path: Data/Models/Actor.cs
+    startLine: 18
+  assemblies:
+  - Catalog
+  namespace: Catalog.Data.Models
+  syntax:
+    content: public string? Nationality { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Nationality As String
+  overload: Catalog.Data.Models.Actor.Nationality*
+- uid: Catalog.Data.Models.Actor.FilmActors
+  commentId: P:Catalog.Data.Models.Actor.FilmActors
+  id: FilmActors
+  parent: Catalog.Data.Models.Actor
+  langs:
+  - csharp
+  - vb
+  name: FilmActors
+  nameWithType: Actor.FilmActors
+  fullName: Catalog.Data.Models.Actor.FilmActors
+  type: Property
+  source:
+    remote:
+      path: catalog/Data/Models/Actor.cs
+      branch: master
+      repo: https://github.com/Irena187/Catalog.git
+    id: FilmActors
+    path: Data/Models/Actor.cs
+    startLine: 20
+  assemblies:
+  - Catalog
+  namespace: Catalog.Data.Models
+  syntax:
+    content: public virtual ICollection<FilmActor> FilmActors { get; set; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.ICollection{Catalog.Data.Models.FilmActor}
+    content.vb: Public Overridable Property FilmActors As ICollection(Of FilmActor)
+  overload: Catalog.Data.Models.Actor.FilmActors*
+references:
+- uid: Catalog.Data.Models
+  commentId: N:Catalog.Data.Models
+  href: Catalog.html
+  name: Catalog.Data.Models
+  nameWithType: Catalog.Data.Models
+  fullName: Catalog.Data.Models
+  spec.csharp:
+  - uid: Catalog
+    name: Catalog
+    href: Catalog.html
+  - name: .
+  - uid: Catalog.Data
+    name: Data
+    href: Catalog.Data.html
+  - name: .
+  - uid: Catalog.Data.Models
+    name: Models
+    href: Catalog.Data.Models.html
+  spec.vb:
+  - uid: Catalog
+    name: Catalog
+    href: Catalog.html
+  - name: .
+  - uid: Catalog.Data
+    name: Data
+    href: Catalog.Data.html
+  - name: .
+  - uid: Catalog.Data.Models
+    name: Models
+    href: Catalog.Data.Models.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Catalog.Data.Models.Actor.Id*
+  commentId: Overload:Catalog.Data.Models.Actor.Id
+  href: Catalog.Data.Models.Actor.html#Catalog_Data_Models_Actor_Id
+  name: Id
+  nameWithType: Actor.Id
+  fullName: Catalog.Data.Models.Actor.Id
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: Catalog.Data.Models.Actor.Name*
+  commentId: Overload:Catalog.Data.Models.Actor.Name
+  href: Catalog.Data.Models.Actor.html#Catalog_Data_Models_Actor_Name
+  name: Name
+  nameWithType: Actor.Name
+  fullName: Catalog.Data.Models.Actor.Name
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: Catalog.Data.Models.Actor.Age*
+  commentId: Overload:Catalog.Data.Models.Actor.Age
+  href: Catalog.Data.Models.Actor.html#Catalog_Data_Models_Actor_Age
+  name: Age
+  nameWithType: Actor.Age
+  fullName: Catalog.Data.Models.Actor.Age
+- uid: System.Nullable{System.Int32}
+  commentId: T:System.Nullable{System.Int32}
+  parent: System
+  definition: System.Nullable`1
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int?
+  nameWithType: int?
+  fullName: int?
+  nameWithType.vb: Integer?
+  fullName.vb: Integer?
+  name.vb: Integer?
+  spec.csharp:
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: '?'
+  spec.vb:
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: '?'
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Catalog.Data.Models.Actor.Nationality*
+  commentId: Overload:Catalog.Data.Models.Actor.Nationality
+  href: Catalog.Data.Models.Actor.html#Catalog_Data_Models_Actor_Nationality
+  name: Nationality
+  nameWithType: Actor.Nationality
+  fullName: Catalog.Data.Models.Actor.Nationality
+- uid: Catalog.Data.Models.Actor.FilmActors*
+  commentId: Overload:Catalog.Data.Models.Actor.FilmActors
+  href: Catalog.Data.Models.Actor.html#Catalog_Data_Models_Actor_FilmActors
+  name: FilmActors
+  nameWithType: Actor.FilmActors
+  fullName: Catalog.Data.Models.Actor.FilmActors
+- uid: System.Collections.Generic.ICollection{Catalog.Data.Models.FilmActor}
+  commentId: T:System.Collections.Generic.ICollection{Catalog.Data.Models.FilmActor}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.ICollection`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.icollection-1
+  name: ICollection<FilmActor>
+  nameWithType: ICollection<FilmActor>
+  fullName: System.Collections.Generic.ICollection<Catalog.Data.Models.FilmActor>
+  nameWithType.vb: ICollection(Of FilmActor)
+  fullName.vb: System.Collections.Generic.ICollection(Of Catalog.Data.Models.FilmActor)
+  name.vb: ICollection(Of FilmActor)
+  spec.csharp:
+  - uid: System.Collections.Generic.ICollection`1
+    name: ICollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.icollection-1
+  - name: <
+  - uid: Catalog.Data.Models.FilmActor
+    name: FilmActor
+    href: Catalog.Data.Models.FilmActor.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.ICollection`1
+    name: ICollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.icollection-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Catalog.Data.Models.FilmActor
+    name: FilmActor
+    href: Catalog.Data.Models.FilmActor.html
+  - name: )
+- uid: System.Collections.Generic.ICollection`1
+  commentId: T:System.Collections.Generic.ICollection`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.icollection-1
+  name: ICollection<T>
+  nameWithType: ICollection<T>
+  fullName: System.Collections.Generic.ICollection<T>
+  nameWithType.vb: ICollection(Of T)
+  fullName.vb: System.Collections.Generic.ICollection(Of T)
+  name.vb: ICollection(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.ICollection`1
+    name: ICollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.icollection-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.ICollection`1
+    name: ICollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.icollection-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic

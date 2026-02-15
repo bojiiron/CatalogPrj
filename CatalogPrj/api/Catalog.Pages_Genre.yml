@@ -1,0 +1,51 @@
+### YamlMime:ManagedReference
+items:
+- uid: Catalog.Pages_Genre
+  commentId: N:Catalog.Pages_Genre
+  id: Catalog.Pages_Genre
+  children:
+  - Catalog.Pages_Genre.CreateModel
+  - Catalog.Pages_Genre.DeleteModel
+  - Catalog.Pages_Genre.DetailsModel
+  - Catalog.Pages_Genre.EditModel
+  - Catalog.Pages_Genre.IndexModel
+  langs:
+  - csharp
+  - vb
+  name: Catalog.Pages_Genre
+  nameWithType: Catalog.Pages_Genre
+  fullName: Catalog.Pages_Genre
+  type: Namespace
+  assemblies:
+  - Catalog
+references:
+- uid: Catalog.Pages_Genre.CreateModel
+  commentId: T:Catalog.Pages_Genre.CreateModel
+  href: Catalog.Pages_Genre.CreateModel.html
+  name: CreateModel
+  nameWithType: CreateModel
+  fullName: Catalog.Pages_Genre.CreateModel
+- uid: Catalog.Pages_Genre.DeleteModel
+  commentId: T:Catalog.Pages_Genre.DeleteModel
+  href: Catalog.Pages_Genre.DeleteModel.html
+  name: DeleteModel
+  nameWithType: DeleteModel
+  fullName: Catalog.Pages_Genre.DeleteModel
+- uid: Catalog.Pages_Genre.DetailsModel
+  commentId: T:Catalog.Pages_Genre.DetailsModel
+  href: Catalog.Pages_Genre.DetailsModel.html
+  name: DetailsModel
+  nameWithType: DetailsModel
+  fullName: Catalog.Pages_Genre.DetailsModel
+- uid: Catalog.Pages_Genre.EditModel
+  commentId: T:Catalog.Pages_Genre.EditModel
+  href: Catalog.Pages_Genre.EditModel.html
+  name: EditModel
+  nameWithType: EditModel
+  fullName: Catalog.Pages_Genre.EditModel
+- uid: Catalog.Pages_Genre.IndexModel
+  commentId: T:Catalog.Pages_Genre.IndexModel
+  href: Catalog.Pages_Genre.IndexModel.html
+  name: IndexModel
+  nameWithType: IndexModel
+  fullName: Catalog.Pages_Genre.IndexModel

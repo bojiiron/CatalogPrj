@@ -1,0 +1,173 @@
+### YamlMime:TableOfContent
+items:
+- uid: Catalog
+  name: Catalog
+  type: Namespace
+  items:
+  - uid: Catalog.Program
+    name: Program
+    type: Class
+- uid: Catalog.Data.Models
+  name: Catalog.Data.Models
+  type: Namespace
+  items:
+  - uid: Catalog.Data.Models.Actor
+    name: Actor
+    type: Class
+  - uid: Catalog.Data.Models.CatalogContext
+    name: CatalogContext
+    type: Class
+  - uid: Catalog.Data.Models.Film
+    name: Film
+    type: Class
+  - uid: Catalog.Data.Models.FilmActor
+    name: FilmActor
+    type: Class
+  - uid: Catalog.Data.Models.FilmGenre
+    name: FilmGenre
+    type: Class
+  - uid: Catalog.Data.Models.Genre
+    name: Genre
+    type: Class
+  - uid: Catalog.Data.Models.Userr
+    name: Userr
+    type: Class
+- uid: Catalog.Migrations
+  name: Catalog.Migrations
+  type: Namespace
+  items:
+  - uid: Catalog.Migrations.AddIdentity
+    name: AddIdentity
+    type: Class
+- uid: Catalog.Pages
+  name: Catalog.Pages
+  type: Namespace
+  items:
+  - uid: Catalog.Pages.ErrorModel
+    name: ErrorModel
+    type: Class
+  - uid: Catalog.Pages.IndexModel
+    name: IndexModel
+    type: Class
+  - uid: Catalog.Pages.PrivacyModel
+    name: PrivacyModel
+    type: Class
+- uid: Catalog.Pages.Account
+  name: Catalog.Pages.Account
+  type: Namespace
+  items:
+  - uid: Catalog.Pages.Account.LoginModel
+    name: LoginModel
+    type: Class
+  - uid: Catalog.Pages.Account.LogoutModel
+    name: LogoutModel
+    type: Class
+  - uid: Catalog.Pages.Account.RegisterModel
+    name: RegisterModel
+    type: Class
+- uid: Catalog.Pages_Actor
+  name: Catalog.Pages_Actor
+  type: Namespace
+  items:
+  - uid: Catalog.Pages_Actor.CreateModel
+    name: CreateModel
+    type: Class
+  - uid: Catalog.Pages_Actor.DeleteModel
+    name: DeleteModel
+    type: Class
+  - uid: Catalog.Pages_Actor.DetailsModel
+    name: DetailsModel
+    type: Class
+  - uid: Catalog.Pages_Actor.EditModel
+    name: EditModel
+    type: Class
+  - uid: Catalog.Pages_Actor.IndexModel
+    name: IndexModel
+    type: Class
+- uid: Catalog.Pages_FilmActor
+  name: Catalog.Pages_FilmActor
+  type: Namespace
+  items:
+  - uid: Catalog.Pages_FilmActor.CreateModel
+    name: CreateModel
+    type: Class
+  - uid: Catalog.Pages_FilmActor.DeleteModel
+    name: DeleteModel
+    type: Class
+  - uid: Catalog.Pages_FilmActor.DetailsModel
+    name: DetailsModel
+    type: Class
+  - uid: Catalog.Pages_FilmActor.EditModel
+    name: EditModel
+    type: Class
+  - uid: Catalog.Pages_FilmActor.IndexModel
+    name: IndexModel
+    type: Class
+- uid: Catalog.Pages_FilmGenre
+  name: Catalog.Pages_FilmGenre
+  type: Namespace
+  items:
+  - uid: Catalog.Pages_FilmGenre.CreateModel
+    name: CreateModel
+    type: Class
+  - uid: Catalog.Pages_FilmGenre.DeleteModel
+    name: DeleteModel
+    type: Class
+  - uid: Catalog.Pages_FilmGenre.DetailsModel
+    name: DetailsModel
+    type: Class
+  - uid: Catalog.Pages_FilmGenre.EditModel
+    name: EditModel
+    type: Class
+  - uid: Catalog.Pages_FilmGenre.IndexModel
+    name: IndexModel
+    type: Class
+- uid: Catalog.Pages_Films
+  name: Catalog.Pages_Films
+  type: Namespace
+  items:
+  - uid: Catalog.Pages_Films.CreateModel
+    name: CreateModel
+    type: Class
+  - uid: Catalog.Pages_Films.DeleteModel
+    name: DeleteModel
+    type: Class
+  - uid: Catalog.Pages_Films.DetailsModel
+    name: DetailsModel
+    type: Class
+  - uid: Catalog.Pages_Films.EditModel
+    name: EditModel
+    type: Class
+  - uid: Catalog.Pages_Films.IndexModel
+    name: IndexModel
+    type: Class
+- uid: Catalog.Pages_Genre
+  name: Catalog.Pages_Genre
+  type: Namespace
+  items:
+  - uid: Catalog.Pages_Genre.CreateModel
+    name: CreateModel
+    type: Class
+  - uid: Catalog.Pages_Genre.DeleteModel
+    name: DeleteModel
+    type: Class
+  - uid: Catalog.Pages_Genre.DetailsModel
+    name: DetailsModel
+    type: Class
+  - uid: Catalog.Pages_Genre.EditModel
+    name: EditModel
+    type: Class
+  - uid: Catalog.Pages_Genre.IndexModel
+    name: IndexModel
+    type: Class
+- uid: Catalog.ViewModels
+  name: Catalog.ViewModels
+  type: Namespace
+  items:
+  - uid: Catalog.ViewModels.LoginViewModel
+    name: LoginViewModel
+    type: Class
+  - uid: Catalog.ViewModels.RegisterViewModel
+    name: RegisterViewModel
+    type: Class
+memberLayout: SamePage

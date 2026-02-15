@@ -1,0 +1,797 @@
+{
+  "source_base_path": "D:/ProjecsCS/Catalog/catalog",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Data.Models.Actor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Data.Models.Actor.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Data.Models.Actor",
+      "Summary": "<p sourcefile=\"api/Catalog.Data.Models.Actor.yml\" sourcestartlinenumber=\"1\">Represents an actor entity in the catalog system, containing\nbasic personal information such as name, age, and nationality,\nas well as a navigation relationship to the films in which\nthe actor has participated through the FilmActor entity.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Data.Models.CatalogContext.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Data.Models.CatalogContext.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Data.Models.CatalogContext",
+      "Summary": "<p sourcefile=\"api/Catalog.Data.Models.CatalogContext.yml\" sourcestartlinenumber=\"1\">Represents the main database context for the Catalog application.\nThis context manages all entity sets related to films, actors, genres,\nand their many-to-many relationships, while also integrating ASP.NET\nIdentity for user management. It defines the database configuration,\nentity mappings, relationships, and constraints using Entity Framework Core.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Data.Models.Film.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Data.Models.Film.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Data.Models.Film",
+      "Summary": "<p sourcefile=\"api/Catalog.Data.Models.Film.yml\" sourcestartlinenumber=\"1\">Represents a film entity in the catalog system, containing\nessential information such as title, release year, director,\ndescription, and rating, along with navigation properties that\ndefine its many-to-many relationships with actors and genres.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Data.Models.FilmActor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Data.Models.FilmActor.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Data.Models.FilmActor",
+      "Summary": "<p sourcefile=\"api/Catalog.Data.Models.FilmActor.yml\" sourcestartlinenumber=\"1\">Represents a junction entity that defines the many-to-many\nrelationship between films and actors in the catalog system.\nStores references to both film and actor entities and enables\nnavigation between them.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Data.Models.FilmGenre.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Data.Models.FilmGenre.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Data.Models.FilmGenre",
+      "Summary": "<p sourcefile=\"api/Catalog.Data.Models.FilmGenre.yml\" sourcestartlinenumber=\"1\">Represents a junction entity that defines the many-to-many\nrelationship between films and genres in the catalog system.\nStores references to both film and genre entities and enables\nnavigation between them.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Data.Models.Genre.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Data.Models.Genre.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Data.Models.Genre",
+      "Summary": "<p sourcefile=\"api/Catalog.Data.Models.Genre.yml\" sourcestartlinenumber=\"1\">Represents a genre entity in the catalog system, containing\ndescriptive information such as name and description, and\ndefining its many-to-many relationship with films through\nthe FilmGenre junction entity.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Data.Models.Userr.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Data.Models.Userr.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Data.Models.Userr",
+      "Summary": "<p sourcefile=\"api/Catalog.Data.Models.Userr.yml\" sourcestartlinenumber=\"1\">Represents an application user entity that extends the ASP.NET\nIdentityUser with additional domain-specific properties such as\nfirst name, last name, and account creation date. This class is\nused for authentication, authorization, and user management\nwithin the catalog system.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Data.Models.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Data.Models.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Data.Models",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Migrations.AddIdentity.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Migrations.AddIdentity.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Migrations.AddIdentity",
+      "Summary": "<p sourcefile=\"api/Catalog.Migrations.AddIdentity.yml\" sourcestartlinenumber=\"1\">A base class inherited by each EF Core migration.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Migrations.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Migrations.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Migrations",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages.Account.LoginModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages.Account.LoginModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages.Account.LoginModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages.Account.LogoutModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages.Account.LogoutModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages.Account.LogoutModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages.Account.RegisterModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages.Account.RegisterModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages.Account.RegisterModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages.Account.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages.Account.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages.Account",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages.ErrorModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages.ErrorModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages.ErrorModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages.IndexModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages.IndexModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages.IndexModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages.PrivacyModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages.PrivacyModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages.PrivacyModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_Actor.CreateModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_Actor.CreateModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_Actor.CreateModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_Actor.DeleteModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_Actor.DeleteModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_Actor.DeleteModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_Actor.DetailsModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_Actor.DetailsModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_Actor.DetailsModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_Actor.EditModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_Actor.EditModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_Actor.EditModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_Actor.IndexModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_Actor.IndexModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_Actor.IndexModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_Actor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_Actor.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_Actor",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_FilmActor.CreateModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_FilmActor.CreateModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_FilmActor.CreateModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_FilmActor.DeleteModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_FilmActor.DeleteModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_FilmActor.DeleteModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_FilmActor.DetailsModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_FilmActor.DetailsModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_FilmActor.DetailsModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_FilmActor.EditModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_FilmActor.EditModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_FilmActor.EditModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_FilmActor.IndexModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_FilmActor.IndexModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_FilmActor.IndexModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_FilmActor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_FilmActor.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_FilmActor",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_FilmGenre.CreateModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_FilmGenre.CreateModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_FilmGenre.CreateModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_FilmGenre.DeleteModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_FilmGenre.DeleteModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_FilmGenre.DeleteModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_FilmGenre.DetailsModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_FilmGenre.DetailsModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_FilmGenre.DetailsModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_FilmGenre.EditModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_FilmGenre.EditModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_FilmGenre.EditModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_FilmGenre.IndexModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_FilmGenre.IndexModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_FilmGenre.IndexModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_FilmGenre.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_FilmGenre.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_FilmGenre",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_Films.CreateModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_Films.CreateModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_Films.CreateModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_Films.DeleteModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_Films.DeleteModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_Films.DeleteModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_Films.DetailsModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_Films.DetailsModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_Films.DetailsModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_Films.EditModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_Films.EditModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_Films.EditModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_Films.IndexModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_Films.IndexModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_Films.IndexModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_Films.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_Films.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_Films",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_Genre.CreateModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_Genre.CreateModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_Genre.CreateModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_Genre.DeleteModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_Genre.DeleteModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_Genre.DeleteModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_Genre.DetailsModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_Genre.DetailsModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_Genre.DetailsModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_Genre.EditModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_Genre.EditModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_Genre.EditModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_Genre.IndexModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_Genre.IndexModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_Genre.IndexModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Pages_Genre.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Pages_Genre.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Pages_Genre",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.Program.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.Program.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.Program",
+      "Summary": "<p sourcefile=\"api/Catalog.Program.yml\" sourcestartlinenumber=\"1\">Defines the application entry point and configuration for the\nCatalog web application. This class configures services such as\nRazor Pages, Entity Framework Core, and ASP.NET Identity, sets up\nauthentication and authorization, and initializes default roles\nand an administrator user during application startup.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.ViewModels.LoginViewModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.ViewModels.LoginViewModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.ViewModels.LoginViewModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.ViewModels.RegisterViewModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.ViewModels.RegisterViewModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.ViewModels.RegisterViewModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.ViewModels.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.ViewModels.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog.ViewModels",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Catalog.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Catalog.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Catalog",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

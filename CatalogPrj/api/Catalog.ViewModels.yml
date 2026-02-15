@@ -1,0 +1,54 @@
+### YamlMime:ManagedReference
+items:
+- uid: Catalog.ViewModels
+  commentId: N:Catalog.ViewModels
+  id: Catalog.ViewModels
+  children:
+  - Catalog.ViewModels.LoginViewModel
+  - Catalog.ViewModels.RegisterViewModel
+  langs:
+  - csharp
+  - vb
+  name: Catalog.ViewModels
+  nameWithType: Catalog.ViewModels
+  fullName: Catalog.ViewModels
+  type: Namespace
+  assemblies:
+  - Catalog
+references:
+- uid: Catalog.ViewModels.LoginViewModel
+  commentId: T:Catalog.ViewModels.LoginViewModel
+  parent: Catalog.ViewModels
+  href: Catalog.ViewModels.LoginViewModel.html
+  name: LoginViewModel
+  nameWithType: LoginViewModel
+  fullName: Catalog.ViewModels.LoginViewModel
+- uid: Catalog.ViewModels.RegisterViewModel
+  commentId: T:Catalog.ViewModels.RegisterViewModel
+  parent: Catalog.ViewModels
+  href: Catalog.ViewModels.RegisterViewModel.html
+  name: RegisterViewModel
+  nameWithType: RegisterViewModel
+  fullName: Catalog.ViewModels.RegisterViewModel
+- uid: Catalog.ViewModels
+  commentId: N:Catalog.ViewModels
+  href: Catalog.html
+  name: Catalog.ViewModels
+  nameWithType: Catalog.ViewModels
+  fullName: Catalog.ViewModels
+  spec.csharp:
+  - uid: Catalog
+    name: Catalog
+    href: Catalog.html
+  - name: .
+  - uid: Catalog.ViewModels
+    name: ViewModels
+    href: Catalog.ViewModels.html
+  spec.vb:
+  - uid: Catalog
+    name: Catalog
+    href: Catalog.html
+  - name: .
+  - uid: Catalog.ViewModels
+    name: ViewModels
+    href: Catalog.ViewModels.html

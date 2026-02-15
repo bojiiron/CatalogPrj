@@ -1,0 +1,51 @@
+### YamlMime:ManagedReference
+items:
+- uid: Catalog.Pages_Films
+  commentId: N:Catalog.Pages_Films
+  id: Catalog.Pages_Films
+  children:
+  - Catalog.Pages_Films.CreateModel
+  - Catalog.Pages_Films.DeleteModel
+  - Catalog.Pages_Films.DetailsModel
+  - Catalog.Pages_Films.EditModel
+  - Catalog.Pages_Films.IndexModel
+  langs:
+  - csharp
+  - vb
+  name: Catalog.Pages_Films
+  nameWithType: Catalog.Pages_Films
+  fullName: Catalog.Pages_Films
+  type: Namespace
+  assemblies:
+  - Catalog
+references:
+- uid: Catalog.Pages_Films.CreateModel
+  commentId: T:Catalog.Pages_Films.CreateModel
+  href: Catalog.Pages_Films.CreateModel.html
+  name: CreateModel
+  nameWithType: CreateModel
+  fullName: Catalog.Pages_Films.CreateModel
+- uid: Catalog.Pages_Films.DeleteModel
+  commentId: T:Catalog.Pages_Films.DeleteModel
+  href: Catalog.Pages_Films.DeleteModel.html
+  name: DeleteModel
+  nameWithType: DeleteModel
+  fullName: Catalog.Pages_Films.DeleteModel
+- uid: Catalog.Pages_Films.DetailsModel
+  commentId: T:Catalog.Pages_Films.DetailsModel
+  href: Catalog.Pages_Films.DetailsModel.html
+  name: DetailsModel
+  nameWithType: DetailsModel
+  fullName: Catalog.Pages_Films.DetailsModel
+- uid: Catalog.Pages_Films.EditModel
+  commentId: T:Catalog.Pages_Films.EditModel
+  href: Catalog.Pages_Films.EditModel.html
+  name: EditModel
+  nameWithType: EditModel
+  fullName: Catalog.Pages_Films.EditModel
+- uid: Catalog.Pages_Films.IndexModel
+  commentId: T:Catalog.Pages_Films.IndexModel
+  href: Catalog.Pages_Films.IndexModel.html
+  name: IndexModel
+  nameWithType: IndexModel
+  fullName: Catalog.Pages_Films.IndexModel

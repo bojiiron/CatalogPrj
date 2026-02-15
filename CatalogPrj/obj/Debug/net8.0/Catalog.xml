@@ -1,0 +1,103 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Catalog</name>
+    </assembly>
+    <members>
+        <member name="T:Catalog.Data.Models.Actor">
+            <summary>
+            Represents an actor entity in the catalog system, containing
+            basic personal information such as name, age, and nationality,
+            as well as a navigation relationship to the films in which
+            the actor has participated through the FilmActor entity.
+            </summary>
+        </member>
+        <member name="T:Catalog.Data.Models.CatalogContext">
+            <summary>
+            Represents the main database context for the Catalog application.
+            This context manages all entity sets related to films, actors, genres,
+            and their many-to-many relationships, while also integrating ASP.NET
+            Identity for user management. It defines the database configuration,
+            entity mappings, relationships, and constraints using Entity Framework Core.
+            </summary>
+        </member>
+        <member name="T:Catalog.Data.Models.Film">
+            <summary>
+            Represents a film entity in the catalog system, containing
+            essential information such as title, release year, director,
+            description, and rating, along with navigation properties that
+            define its many-to-many relationships with actors and genres.
+            </summary>
+        </member>
+        <member name="T:Catalog.Data.Models.FilmActor">
+            <summary>
+            Represents a junction entity that defines the many-to-many
+            relationship between films and actors in the catalog system.
+            Stores references to both film and actor entities and enables
+            navigation between them.
+            </summary>
+        </member>
+        <member name="T:Catalog.Data.Models.FilmGenre">
+            <summary>
+            Represents a junction entity that defines the many-to-many
+            relationship between films and genres in the catalog system.
+            Stores references to both film and genre entities and enables
+            navigation between them.
+            </summary>
+        </member>
+        <member name="T:Catalog.Data.Models.Genre">
+            <summary>
+            Represents a genre entity in the catalog system, containing
+            descriptive information such as name and description, and
+            defining its many-to-many relationship with films through
+            the FilmGenre junction entity.
+            </summary>
+        </member>
+        <member name="T:Catalog.Data.Models.Userr">
+            <summary>
+            Represents an application user entity that extends the ASP.NET
+            IdentityUser with additional domain-specific properties such as
+            first name, last name, and account creation date. This class is
+            used for authentication, authorization, and user management
+            within the catalog system.
+            </summary>
+        </member>
+        <member name="T:Catalog.Migrations.AddIdentity">
+            <inheritdoc />
+        </member>
+        <member name="M:Catalog.Migrations.AddIdentity.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Catalog.Migrations.AddIdentity.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Catalog.Migrations.AddIdentity.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:Catalog.Program">
+            <summary>
+            Defines the application entry point and configuration for the
+            Catalog web application. This class configures services such as
+            Razor Pages, Entity Framework Core, and ASP.NET Identity, sets up
+            authentication and authorization, and initializes default roles
+            and an administrator user during application startup.
+            </summary>
+        </member>
+        <member name="T:Catalog.Properties.Resources">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Catalog.Properties.Resources.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Catalog.Properties.Resources.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+    </members>
+</doc>
